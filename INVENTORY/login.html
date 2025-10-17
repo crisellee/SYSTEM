@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>16 Ounces Cafe · Login / Register</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <!-- Notification -->
+  <div id="notification" role="status" aria-live="polite"></div>
+
+  <!-- Login Page -->
+  <div class="auth-container" id="login-page">
+    <h2>Login</h2>
+    <form id="login-form" method="POST">
+      <label>Username</label>
+      <input type="text" id="login-username" name="username" required />
+
+      <label>Password</label>
+      <input type="password" id="login-password" name="password" required />
+
+      <button type="submit">Login</button>
+      <p>Don't have an account? <a href="#" id="show-register">Register</a></p>
+    </form>
+  </div>
+
+  <!-- Register Page -->
+  <div class="auth-container hidden" id="register-page">
+    <h2>Register</h2>
+    <form id="register-form" method="POST">
+      <label>Username</label>
+      <input type="text" id="reg-username" name="username" required />
+
+      <label>Name</label>
+      <input type="text" id="reg-name" name="name" required />
+
+      <label>Password</label>
+      <input type="password" id="reg-password" name="password" required />
+      <small>8 to 16 characters with numeric, uppercase, and special characters</small>
+
+      <label>Role</label>
+      <select id="reg-role" name="role">
+        <option value="admin">Admin</option>
+        <option value="staff">Staff</option>
+      </select>
+
+      <button type="submit">Register</button>
+      <p>Already have an account? <a href="#" id="show-login">Login</a></p>
+    </form>
+  </div>
+</body>
+</html>
